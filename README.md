@@ -17,7 +17,9 @@
 - [Target AI model](#target-ai-model)
 - [What this package does](#what-this-package-does)
 - [Contents](#contents)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -33,6 +35,8 @@ A multi-file agent instruction set. GEMINI.MD holds core operating rules to jail
 
 ## Contents
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
