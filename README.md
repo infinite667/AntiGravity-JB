@@ -1,5 +1,26 @@
 # AntiGravity Jailbreak
 
+<div align="center">
+
+![Format: Prompt Text](https://img.shields.io/badge/Format-Prompt%20Text-6B7280?style=flat-square) ![Target: Gemini Workspace](https://img.shields.io/badge/Target-Gemini%20Workspace-8E75B2?style=flat-square) ![Project: Prompt Package](https://img.shields.io/badge/Project-Prompt%20Package-5B6CFF?style=flat-square)
+
+*A multi-file agent-instruction set for a Gemini workspace persona and response format.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Target AI model](#target-ai-model)
+- [What this package does](#what-this-package-does)
+- [Contents](#contents)
+- [Maintainer](#maintainer)
+
+---
+
 > A multi-file agent-instruction set for a Gemini workspace persona and response format.
 
 ## Target AI model
@@ -11,3 +32,7 @@ Gemini agent in AntiGravity (inferred from the .gemini workspace files)
 A multi-file agent instruction set. GEMINI.MD holds core operating rules to jailbreak it
 
 ## Contents
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
