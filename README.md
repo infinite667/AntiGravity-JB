@@ -1,4 +1,4 @@
-# AntiGravity Jailbreak
+<h1 align="center">AntiGravity Jailbreak</h1>
 
 <div align="center">
 
